@@ -1,0 +1,25 @@
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Models and checkpoints (massive files)
+fine_tuned_model/
+training_results/
+checkpoint-*/
+
+# Local datasets and output logs
+chat_logs.json
+test_chat_logs.json
+temp_audio/
+logs/
+
+# Environments and OS files
+.env
+.venv
+venv/
+ENV/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
